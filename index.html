@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<title>Flatship — site estático de exemplo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { color-scheme: dark }
+  body { font: 16px/1.65 system-ui, sans-serif; background:#0a0a0a; color:#fafafa;
+         max-width:42rem; margin:4rem auto; padding:0 1.5rem }
+  h1 { font-size:1.9rem; letter-spacing:-.02em; margin:0 0 .5rem }
+  code { background:#1c1c1c; padding:.15rem .4rem; border-radius:3px; font-size:.9em }
+  .ok { color:#3fb950 }
+  a { color:#a78bfa }
+  footer { margin-top:3rem; color:#737373; font-size:.9rem; border-top:1px solid #222; padding-top:1rem }
+</style>
+<h1>Site estático</h1>
+<p class="ok">Se você está lendo isto, o produto <strong>Static Site</strong>
+funciona: a plataforma construiu o repositório, publicou a saída e a borda
+está servindo.</p>
+<p>Não há processo nenhum rodando por trás desta página — só arquivos no disco
+do nó, atrás do Caddy. É por isso que um site estático custa menos: não há
+contêiner de pé para ser cobrado.</p>
+<p><a href="/sobre.html">Uma segunda página</a>, porque servir só a raiz não
+prova roteamento.</p>
+<footer>Exemplo do repositório Flatship. Serve para testar, não para copiar.</footer>
